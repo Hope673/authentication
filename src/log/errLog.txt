@@ -1,0 +1,7 @@
+2026-11-28	10343c1e-d158-4745-99cc-24b21c9482b3	ReferenceError: pwd is not defined
+2026-11-28	77592357-5a5d-41fd-ab2e-a4371ee52abe	ReferenceError: Cannot access 'result' before initialization
+2026-11-28	50e6d482-729c-4eb7-807c-1df186c0544e	TypeError: Cannot read properties of undefined (reading 'username')
+2026-11-28	cbd908e1-c01e-43a3-a4e4-c46b0142c927	TypeError: Cannot read properties of undefined (reading 'username')
+2026-11-28	124473f1-aa32-4a20-9b8c-9ffa879dec3e	TypeError: Cannot read properties of undefined (reading 'username')
+2026-11-28	087a8467-f46d-4469-9433-795e5e321f8a	TypeError: Cannot read properties of undefined (reading 'username')
+2026-11-28	fdae4841-02ea-488f-81f4-d77471b113c9	TypeError: Cannot read properties of undefined (reading 'roles')
