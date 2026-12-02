@@ -1,12 +1,17 @@
 const User = require('../models/User')
-const getAllUser = async (res, req) => {
-    const user = await User.find()
-    if (!user.length) {
-        return res.status(200).json({message: "There is no User"})
-    }
-    res.json(user)
-}
+const getAllUser = async (req, res, next) => {
+    try {
+        const users = await User.find().select('username _id').lean();
 
+        if (!users.length) {
+            return res.status(200).json({ users: [], message: 'There is no User' });
+        }
+
+        return res.status(200).json(users);
+    } catch (err) {
+        next(err);
+    }
+};
 const deleteAUser = async (req, res) => {
     if (!req.body?.id) {
         return res.status(400).json({message: 'User Id is required'})

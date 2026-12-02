@@ -5,7 +5,7 @@ const app = express()
 const cors = require('cors')
 const corsOptions = require('./config/corsOptions')
 const verifyJWT = require('./middleware/verifyJWT')
-const cookieparser = require('cookie-parser')
+const cookieParser = require('cookie-parser')
 const credentials = require('./middleware/credentials')
 const connectDB = require('./config/connectDB')
 
@@ -18,8 +18,10 @@ app.use(express.urlencoded({ extended: false }));
 
 app.use(express.json())
 
-app.use(cookieparser())
-
+app.use(cookieParser())
+app.get('/', (req, res) => {
+    res.json({message: "Working"})
+})
 app.use('/api/register', require('./routes/register'))
 app.use('/api/auth', require('./routes/auth'))
 app.use('/api/refresh', require('./routes/refresh'))
